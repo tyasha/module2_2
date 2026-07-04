@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-table-label
+      author: yakov
+      changes:
+        - sqlFile:
+            path: 002-label.sql
+            relativeToChangelogFile: true

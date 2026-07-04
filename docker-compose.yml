@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16            # официальный образ PostgreSQL версии 16
+    container_name: module2-postgres
+    environment:
+      POSTGRES_DB: module2        # имя создаваемой базы
+      POSTGRES_USER: postgres     # пользователь
+      POSTGRES_PASSWORD: postgres # пароль
+    ports:
+      - "5432:5432"               # проброс порта: localhost:5432 -> порт БД в контейнере
+    volumes:
+      - pg_data:/var/lib/postgresql/data  # данные переживают перезапуск контейнера
+
+volumes:
+  pg_data:

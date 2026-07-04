@@ -1,0 +1,16 @@
+databaseChangeLog:
+  - include:
+      file: changes/001-writer/001-create-writer.yaml
+      relativeToChangelogFile: true
+
+  - include:
+      file: changes/002-label/002-label.yaml
+      relativeToChangelogFile: true
+
+  - include:
+      file: changes/003-post/003-post.yaml
+      relativeToChangelogFile: true
+
+  - include:
+      file: changes/004-post_label/004-post_label.yaml
+      relativeToChangelogFile: true

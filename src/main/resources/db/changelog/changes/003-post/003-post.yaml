@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-table-post
+      author: yakov
+      changes:
+        - sqlFile:
+            path: 003-post.sql
+            relativeToChangelogFile: true

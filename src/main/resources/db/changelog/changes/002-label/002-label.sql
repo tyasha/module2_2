@@ -1,0 +1,5 @@
+CREATE TABLE label
+(
+    id   BIGSERIAL PRIMARY KEY,
+    name VARCHAR(30) NOT NULL UNIQUE
+);

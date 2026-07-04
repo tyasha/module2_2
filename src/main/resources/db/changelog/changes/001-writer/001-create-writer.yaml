@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-table-writer
+      author: yakov
+      changes:
+        - sqlFile:
+            path: 001-create-writer.sql
+            relativeToChangelogFile: true
